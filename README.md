@@ -56,3 +56,22 @@ All plots are generated in the `.py` scripts and saved under the `plots/` folder
 ---
 
 All solutions are implemented in Python using Jupyter notebooks and converted to `.py` scripts.
+
+## 🍚 Assumption on Daily Rice Consumption
+
+For the purpose of this project, I assumed that each person consumes 8 ounces of rice per day, which is approximately **3500 grains**.  
+This estimation is based on general nutritional guidelines and typical serving sizes.
+
+---
+
+## ℹ️ Additional Info
+
+Author: Victor Karisa  
+Date: 2025-09-11
+
+This repository contains solutions for:
+- Problem 1: Day 100 computation
+- Problem 2: Function implementation
+- Problem 3: 180 days computation
+
+All solutions are implemented in Python using Jupyter notebooks and converted to `.py` scripts.
