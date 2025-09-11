@@ -3,6 +3,9 @@
 
 # In[10]:
 
+import matplotlib
+matplotlib.use("Agg")   # non-GUI backend for headless environments
+
 
 def compute_sorori_shinzaemon(n_days=100):
     """
@@ -40,6 +43,11 @@ print("Total grains by day 100:", list_total_grains[-1])
 
 
 import matplotlib.pyplot as plt
+import os
+
+# Ensure 'plots' folder exists
+os.makedirs("plots", exist_ok=True)
+
 
 days = list(range(1, 101))  # x-axis (1 to 100)
 
@@ -51,7 +59,7 @@ plt.plot(days, list_n_grains, label="Grains per Day")
 # Cumulative total
 plt.plot(days, list_total_grains, label="Total Grains (Cumulative)")
 
-# we get a straight line with a positive gradient when we use a log scale
+# We get a straight line with a positive gradient when we use a log scale
 plt.xlabel("Day")
 plt.ylabel("Number of Grains")
 plt.title("Sorori Shinzaemon Rice Doubling - 100 Days")
@@ -59,7 +67,9 @@ plt.legend()
 plt.yscale('log')  # use log scale to see trend because numbers will grow extremely HUGE
 plt.grid(True)
 
-plt.show()
+plt.savefig("plots/problem1_log.png")   # change filename per problem file
+plt.close()
+# plt.show()
 
 
 # In[13]:
@@ -77,5 +87,7 @@ plt.title("Sorori Shinzaemon Rice Doubling - 100 Days (Linear Scale)")
 plt.legend()
 plt.grid(True)
 
-plt.show()
+plt.savefig("plots/problem1_expo.png")   # change filename per problem file
+plt.close()
+# plt.show()
 

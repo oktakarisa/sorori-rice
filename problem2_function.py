@@ -1,7 +1,17 @@
+
 #!/usr/bin/env python
 # coding: utf-8
 
+
+import matplotlib
+matplotlib.use("Agg")   # non-GUI backend for headless environments
+
 import matplotlib.pyplot as plt
+import os
+
+# Ensure 'plots' folder exists
+os.makedirs("plots", exist_ok=True)
+
 
 def compute_sorori_shinzaemon(n_days=100):
     """
@@ -49,7 +59,9 @@ plt.xlabel('Day')
 plt.ylabel('Grains')
 plt.yscale('log')
 plt.grid(True)
-plt.show()
+plt.savefig("plots/problem2_daily_grains_log.png")
+plt.close()
+# plt.show()
 
 # 2. Daily grains (linear scale)
 plt.figure(figsize=(10, 6))
@@ -58,7 +70,9 @@ plt.title("Grains on Each Day (Linear Scale)")
 plt.xlabel("Day")
 plt.ylabel("Grains")
 plt.grid(True)
-plt.show()
+plt.savefig("plots/problem2_daily_grains_linear.png")
+plt.close()
+# plt.show()
 
 # 3. Cumulative grains (linear scale)
 plt.figure(figsize=(10, 6))
@@ -67,7 +81,9 @@ plt.title("Cumulative Grains by Day (Linear Scale)")
 plt.xlabel("Day")
 plt.ylabel("Total Grains")
 plt.grid(True)
-plt.show()
+plt.savefig("plots/problem2_cumulative_grains_linear.png")
+plt.close()
+# plt.show()
 
 # 4. Daily vs Cumulative (combined plot)
 plt.figure(figsize=(10, 6))
@@ -78,7 +94,9 @@ plt.xlabel('Day')
 plt.ylabel('Number of Grains')
 plt.legend()
 plt.grid(True)
-plt.show()
+plt.savefig("plots/problem2_combined_grains_linear.png")
+plt.close()
+# plt.show()
 
 # --- Print summary values ---
 print("Grains on day 100:", grains[-1])
