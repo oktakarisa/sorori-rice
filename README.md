@@ -21,6 +21,16 @@ This project solves the classic Sorori Shinzaemon rice doubling story using Pyth
 - matplotlib
 
 
+
+
+
+## Assumption on Daily Rice Consumption
+-For the purpose of this project, I assumed that each person consumes 8 ounces of rice per day, which is approximately 3500 grains.
+-This estimation is based on general nutritional guidelines and typical serving sizes.
+
+
+
+
 ## Additional Info
 
 Author: Victor Karisa  
