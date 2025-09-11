@@ -20,3 +20,16 @@ This project solves the classic Sorori Shinzaemon rice doubling story using Pyth
 - Jupyter Notebook
 - matplotlib
 
+
+## Additional Info
+
+Author: Victor Karisa  
+Date: 2025-09-11
+
+This repository contains solutions for:
+- Problem 1: Day 100 computation
+- Problem 2: Function implementation
+- Problem 3: 180 days computation
+
+All solutions are implemented in Python using Jupyter notebooks and converted to .py scripts.
+
