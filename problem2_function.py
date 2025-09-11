@@ -3,7 +3,6 @@
 
 import matplotlib.pyplot as plt
 
-# --- Single function ---
 def compute_sorori_shinzaemon(n_days=100):
     """
     Calculate daily and cumulative grains of rice according to the Sorori Shinzaemon story.
